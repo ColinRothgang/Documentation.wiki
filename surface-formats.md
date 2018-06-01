@@ -19,16 +19,9 @@ Additionally, the native formats of the [theorem prover
 libraries](/libraries) imported into MathHub are handled by special
 importers on a system-by-system basis.
 
-These surface formats are supported in the [MathHub online
-editor](/help/online-authoring.html) (choose the respective format in
-the editing filter)
+These surface formats are supported in the [[MathHub online editor|online-authoring]
+(choose the respective format in the editing filter)
 
 Flexiformal content authored in any of these surface formats can is
-[[converted|build-system]] to
-[[OMDoc/MMT|omdoc-mmt]] format for
-[[interoperability|interoperability]] and processing in
-MathHub.info.
-
-To integrate another surface format into MathHub, we need an [OMDoc
-converter](/help/omdoc-conversion.html), a Drupal editing filter, and
-[[editing services|online-authoring]].
+[[converted|build-system]] to [[OMDoc/MMT|omdoc-mmt]] format for
+[[interoperability|interoperability]] and processing in MathHub.info.

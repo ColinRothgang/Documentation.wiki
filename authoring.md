@@ -9,7 +9,6 @@ the
     and creation synchronized via the revision control system.
 
 The online interface is intended for casual or in-place editing of
-[MathHub](https://MathHub.info) contents, while the offline workflow is
-for power-users. The two workflows are coordinated by GIT-based
-distribution facilities (see the [MathHub
-architecture](/help/architecture.html) for a discussion.
+[MathHub](https://MathHub.info) contents, while the offline workflow is for
+power-users. The two workflows are coordinated by GIT-based distribution facilities (see
+the [[MathHub architecture|architecture]] for a discussion.
