@@ -5,7 +5,7 @@ These help pages are the user-level documentation of the
 documentation (installation, configuration, contributing) see the
 [GitHub repositories](https://github.com/MathHubInfo).
 
-1.[[About MathHub|about]]
+1. [[About MathHub|about]]
 2.  MathHub Content
     1.  [[FlexiForms|FlexiForms]]
     2.  [[Surface Formats|surface-formats]]
