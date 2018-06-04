@@ -7,13 +7,14 @@ formal and semi-formal representations of knowledge
   - [Developers](https://github.com/KWARC/MathHub/graphs/contributors)
   - [[Funding|funding]]
   - [MathHub](https://mathhub.info) Mailing Lists
-      - General Discussion: <users@mathhub.info>
+      - for ***general discussion***: <users@mathhub.info>
         ([subscribe/archives](http://lists.informatik.uni-erlangen.de/mailman/listinfo/mathhub))
-      - Announcements: <announce@mathhub.info>
-        ([subscribe/archives](http://lists.informatik.uni-erlangen.de/mailman/listinfo/-mathhub-announce))
-      - Developers: <dev@mathhub.info>
+      - for ***announcements***: <announce@mathhub.info>
+        ([subscribe/archives](http://lists.informatik.uni-erlangen.de/mailman/listinfo/mathhub-announce))
+        (low volume)
+      - for ***MathHub developers***: <dev@mathhub.info>
         ([subscribe/archives](http://lists.informatik.uni-erlangen.de/mailman/listinfo/mathhub-dev))
-  - The [MathHub](https://mathhub.info) Advisory Board: [to be
-    determined](https://github.com/KWARC/MathHub/issues/241)
+  - The [MathHub](https://mathhub.info) Advisory Board:
+    [to be determined](https://github.com/KWARC/MathHub/issues/241)
   - The Editorial Board of the [MathHub](https://mathhub.info) Notices:
     [to be determined](https://github.com/KWARC/MathHub/issues/242)
