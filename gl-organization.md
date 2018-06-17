@@ -13,14 +13,7 @@ on topical and personal repositories, which in turn are organized in
 groups. Note that some of the links below may be inaccessible without
 special permissions.
 
-1.  The [MathHub Group](http://gl.mathhub.info/groups/MathHub) hosts
-    tools and general documentation for MathHub.info, currently the
-    repositories
-      - [LocalMH](http://gl.mathhub.info/MathHub/localmh) for the
-        [[lmh|lmh]] tool for local MathHub editing
-      - [sysdoc](http://gl.mathhub.info/MathHub/sysdoc) for the
-        MathHub.info system documentation
-2.  **Project groups** host repositories for projects e.g.
+1.  **Project groups** host repositories for projects e.g.
       - [KwarcMH](http://gl.mathhub.info/groups/KwarcMH) for the
         flexiforms for [KWARC](http://kwarc.info) projects
       - [BaseMH](http://gl.mathhub.info/groups/BaseMH) for
@@ -28,7 +21,7 @@ special permissions.
         is
       - [smglom](http://gl.mathhub.info/groups/smglom) for the Semantic
         Multilingual Glossary for Mathematics
-3.  **Personal groups** host personal repositories, they come
+2.  **Personal groups** host personal repositories, they come
     automatically with a MathHub author account.
 
 ### Layout of a MathHub Repository
