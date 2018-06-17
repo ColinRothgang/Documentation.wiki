@@ -1,4 +1,4 @@
-# MathHub Build System
+# MathHub Build System (NEEDS UPDATE)
 
 As MathHub content is authored in human-oriented [[surface formats|surface-formats]], but processed in
 [[OMDoc/MMT|omdoc-mmt]], MathHub needs to support the conversion and change/conflict
