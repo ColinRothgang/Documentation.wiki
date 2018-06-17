@@ -11,12 +11,11 @@ corresponding to the library.
 
 The MathHub library committee currently consists of:
 
-1.  Prof. Dr. [Michael Kohlhase](http://kwarc.info/kohlhase), [Computer
-    Science, FAU
+1.  Prof. Dr. [Michael Kohlhase](http://kwarc.info/kohlhase), [Computer Science, FAU
     Erlangen-Nürnberg](https://www.informatik.uni-erlangen.de/) (chair;
     informal libraries)
-2.  Dr. habil. [Florian Rabe](http://kwarc.info/frabe), [Jacobs
-    University Bremen](http://jacobs-university.de) (formal libraries).
+2.  Dr. habil. [Florian Rabe](http://kwarc.info/frabe), [Computer Science, FAU
+    Erlangen-Nürnberg](https://www.informatik.uni-erlangen.de/) and LRI, Paris Sud (formal libraries).
 
 To propose a library or archive for addition contact the library
 committee and specify the contribution to the MathHub ecosystem (why
