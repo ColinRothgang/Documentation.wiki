@@ -1,10 +1,7 @@
 # MathHub Administration
 
 Here we document the workflows of [MathHub](http:/mathhub.info)
-administrators, i.e. users who have admin rights on the MathHub Drupal
-installation and an account with `sudo` rights on the server (currently
-`pine.pine.eecs.jacobs-university.de` for <http://mathhub.info>, or the
-machine you set up your private server on).
+administrators, i.e. users who have [rights to Mathhub admin](http://new.mathhub.info/admin).
 
 Almost all administrative tasks can be done via the [admin
 page](/mh/administrate_mathhub) and are somewhat self-explanatory. For
