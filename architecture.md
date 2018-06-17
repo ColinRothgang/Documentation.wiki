@@ -37,10 +37,10 @@ better suited for human manipulation and then converted to OMDoc by the
 [[MathHub build system|build-system]], which also supports
 collection maintenance by error reporting and continuous integration.
 
-User/account management is supported by Drupal and GitLab (accounts are
-synchronized between the two), and access control is provided by GIT at
-the level of [[math archives|math-archives]]: a user can work
-with all the content in MathHub she can clone from GitLab.
+The MathHub front-end is user-independent.  User/account management is relegated to
+GitLab, and access control is provided by GIT at the level of
+[[math archives|math-archives]]: a user can work with all the content in MathHub she can
+clone from GitLab.
 
 User-specific semantic services are provided by service providers, e.g.  the
 [MMT API](http://uniformal.github.io), which load a subset of the MathHub content visible

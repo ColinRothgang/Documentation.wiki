@@ -23,4 +23,4 @@ by providing
   - GIT repositories ([[public and private escrow|ip]]) for
     mathematical documentation projects
 
-The FlexiForms on MathHub.info can be accessed via [Libraries](/mh/libraries) in the navigation menu. For general discussions go to the "Discussions" tab. Discussions on a particular Flexiform can be initiated below the material, and localized discussions can be initiated (and used) by clicking on the knowledge item.  [[... documentation|Home]]
+The FlexiForms on MathHub.info can be accessed via [Libraries](/mh/libraries) in the navigation menu.

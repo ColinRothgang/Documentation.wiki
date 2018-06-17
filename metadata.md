@@ -1,10 +1,5 @@
 # MathHub Metadata
 
-Metadata in MathHub.info is [[flexiformal|FlexiForms]] as
-well. We currently employ a very simple mixture of key/value properties
-(metadata) and narrative descriptions (documentation) that are
-sufficient to generate Drupal pages and user oriented documentation.
-
 Metadata and documentation occur at three levels:
 
 1.  at the **system-level** in the `meta` pseudo-library that contains
