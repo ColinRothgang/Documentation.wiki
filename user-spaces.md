@@ -13,5 +13,3 @@ MathHub-specific layout:
     documentation
 2.  a set of [[math archives|math-archives]] that contains the
     [[flexiformal content|FlexiForms]].
-
-The set of user spaces in MathHub can be found [here](https://mathhub.info/mh/userspaces).
