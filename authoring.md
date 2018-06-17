@@ -1,6 +1,6 @@
 # MathHub Authoring
 
-Authors can manage their [[flexiforms|FlexiForm]] either via
+Authors can manage their [[flexiforms|FlexiForms]] either via
 the
 
 1.  [[online interface|online-authoring]] for direct
