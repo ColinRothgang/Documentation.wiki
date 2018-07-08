@@ -4,7 +4,7 @@
 public resources of flexiformal documents usually developed and
 maintained by a community.
 
-MathHub libraries ([current list](https://mathhub.info/mh/libraries))
+MathHub libraries ([current list](https://new.mathhub.info/#/library))
 are established by the **MathHub library committee**, which also liaises
 with the community that develops, curates, and maintains the resource
 corresponding to the library.

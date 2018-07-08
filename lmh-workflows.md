@@ -6,74 +6,7 @@ analogously.
 
 ## Setup Local MathHub Working Copy
 
-### Dependencies
-
-The `lmh` installer requires the following programs installed to
-function properly:
-
-  - pip
-      - python module: `psutil`
-      - python module: `argparse`
-  - git
-
-In addition to the installer dependencies the following are required for
-`lmh` to run properly:
-
-  - `pdflatex`, preferably TexLive 2013 or newer
-  - perl with `cpanminus` installed
-  - libxml2
-  - libxslt
-  - java
-
-On newer Ubuntu / Debian systems, all required packages may be installed
-with the following
-    command:
-
-<div>
-
-    sudo apt-get install python python-pip python-psutil subversion texlive
-    cpanminus libxml2-dev libxslt-dev libgdbm-dev 
-
-</div>
-
-### Installation
-
-After having installed the dependencies, you can install `lmh`.
-
-For this, you can first download the installer with pip. This will
-require superuser rights, so depending on your system you might have to
-use `sudo`.
-
-<div>
-
-``` 
-pip install lmh 
-      
-```
-
-</div>
-
-Then you can run the following command as a normal user:
-
-<div>
-
-``` 
-lmh core --install
-      lmh setup --install
-      
-```
-
-</div>
-
-This will install `lmh` into `$HOME/localmh` by default. If you want to
-change the installation directory, you can use `lmh core --install-to
-/somewhere/else`. If you have `lmh` installed and want to find out the
-installation directory, you can use `lmh root`.
-
-In case `lmh setup` fails, please make sure you have all the
-prerequisites installed.
-
-## Installing Repositories
+ ## Installing Repositories
 
 Now, you can install the repositories you want to work on via
 
@@ -198,10 +131,10 @@ recommend using that where possible.
 
 So a typical editing cycle consists of:
 
-    lmh update
+    mmt lmh pull
     # do some editing with your favorite editor
-    lmh commit
-    lmh push
+    mmt lmh commit
+    mmt lmh push
 
 If you have done edits on other repositories (or are not sure whether
 you may have, adding the -a option to the last two will give you peace
@@ -209,15 +142,14 @@ of mind.
 
 ### Multi-Repository Actions
 
-The most important `lmh` actions are the following ones
+The most important `mmt lmh` actions are the following ones
 
-  - `lmh update` updates the current subdirectory in the working copy
-    from the respective repositories (`lmh update -a` the whole working
-    copy)
-  - `lmh commit -m "message"` commits the current subdirectory in the
+  - `mmt lmh pull` updates the current subdirectory in the working copy
+    from the respective repositories. 
+  - `mmt lmh commit -m "message"` commits the current subdirectory in the
     working copy (`lmh commit -a -m "message"` the whole working copy)
-  - `lmh push` pushes all committed changes from the current directory
-    in the working copy to the respective repositories (`lmh push -a`
+  - `mmt lmh push` pushes all committed changes from the current directory
+    in the working copy to the respective repositories (`mmt lmh push -a`
     the whole working copy).
 
 ### Creating a new MathHub repository
@@ -230,20 +162,18 @@ To create a MathHub repository, you need to:
     `mkohlhase/test` as an example below.
 
   - install the repository in the MathHub working copy with `lmh install
-    mkohlhase/test`. As this is an un-initialized repository, `lmh`
+    mkohlhase/test`. As this is an un-initialized repository, `mmt lmh`
     reports some warnings and errors.
 
-  - we initialize the repository with `lmh init`, which generates the
-    files `build.msl`, `serve.msl`, `META-INF/MANIFEST.MF`,
-    `lib/pre.tex`, `lib/post.tex`, `lib/WApersons.tex` which are needed
-    by MathHub and a MathHub/sTeX-specific `.gitignore` (background).
+  - we initialize the repository with `mmt lmh init`, which generates the
+    files `build.msl`, `serve.msl`, `META-INF/MANIFEST.MF`which are needed
+    by MathHub. 
 
-  - We add them to the repository with `git add *.msl
-    META-INF/MANIFEST.MF`. If the repository depends on other MathHub
+  - We add them to the repository with `git add .`. If the repository depends on other MathHub
     repositories, we can add them in the line starting with
     dependencies: in `META-INF/MANIFEST.MF`.
 
-  - We commit them with `git commit -a -m "new"` and push with `git push
+  - We commit them with `git commit -am "new repository"` and push with `git push
     origin master`.
 
 The flexiforms in the repository belong into the source subdirectory.
@@ -252,6 +182,6 @@ directory.
 
 ## Reporting issues
 
-If you find an issue with `lmh`, please report it at
-<http://gl.mathhub.info/MathHub/localmh/issues>. Make sure you have all
+If you find an issue with `mmt lmh`, please report it at 
+<https://github.com/UniFormal/MMT/issues/new>. Make sure you have all
 dependencies installed before filing an issue.

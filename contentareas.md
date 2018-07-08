@@ -23,4 +23,4 @@ template:
 
 The content is organized in [[libaries|libraries]], which are overseen and approved by the
 [[MathHub library commitee|library-committee]]. The set of libraries in MathHub can be
-found [here](/mh/libraries).
+found [here](https://new.mathhub.info/#/library).

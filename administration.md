@@ -3,10 +3,6 @@
 Here we document the workflows of [MathHub](http:/mathhub.info)
 administrators, i.e. users who have [rights to Mathhub admin](http://new.mathhub.info/admin).
 
-Almost all administrative tasks can be done via the [admin
-page](/mh/administrate_mathhub) and are somewhat self-explanatory. For
-the rest we tabulate workflows below:
-
 ### 1\. Adding a new MathHub library
 
 Make sure that you have a well-configured MathHub Library, i.e. a group on
