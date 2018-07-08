@@ -17,4 +17,4 @@ MathHub.info aims to drive down the cost of flexiformalization further by provid
   - an online and offline authoring and document development infrastructure, and
   - GIT repositories ([[public and private escrow|ip]]) for mathematical documentation projects
 
-The FlexiForms on MathHub.info can be accessed via [Libraries](/mh/libraries) in the navigation menu.
+The FlexiForms on MathHub.info can be accessed via [Libraries](https://new.mathhub.info/#/library/) in the navigation menu.
