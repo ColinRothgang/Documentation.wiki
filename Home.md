@@ -15,6 +15,7 @@ documentation (installation, configuration, contributing) see the
     2.  [[Interoperability|interoperability]]
     3.  [[Access|access]]
     4.  [[Authoring|authoring]]
+    5.  [[Statistics|statistics]]
 4.  [[Community|community]]
 5.  [[Development|development]]
     1.  [[System Architecture|architecture]]
